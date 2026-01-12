@@ -5,6 +5,8 @@ import ee
 import geemap.foliumap as geemap
 from datetime import date
 
+ee.Authenticate()
+
 # ----------------------------------
 # Earth Engine Initialization
 # ----------------------------------
